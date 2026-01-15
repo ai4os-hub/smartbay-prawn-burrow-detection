@@ -1,76 +1,31 @@
 metadata_version: 2.0.0
 title: smartbay-prawn-burrow-detection
-summary: "AI-based Prawn Burrow detection and classification algorithm based on YOLOv8. The model has been tuned to detect and classify Prawn Burrows in Irish Prawn (Nephrops norvegicus) Fishery Areas."
-description: |-
-  AI-based Prawn Burrow detection and classification algorithm based on YOLOv8.
-  The model has been tuned to detect and classify Prawn Burrows in Irish Prawn (Nephrops norvegicus) Fishery Areas.
-  Norway prawns (Nephrops norvegicus), also known as the Dublin Bay prawn, are common around the Irish coast. They are found in distinct sandy/muddy areas where the sediment is suitable for them to construct their burrows. Nephrops spend a great deal of time in their burrows and their emergence from these is related to time of year, light intensity and tidal strength. The Irish Nephrops fishery is extremely valuable with landings recently worth around €55m at first sale, supporting an important Irish fishing industry.
-    
-  Nephrops are managed in Functional Units (FUs). The Marine Institute has conducted [under water television surveys](https://www.marine.ie/site-area/areas-activity/fisheries-ecosystems/nephrops-under-water-tv-surveys) since 2002 to independently estimate abundance, distribution and stock sizes of Nephrops norvegicus.
-  As part of the iMagine project a selection of images from the Underwater TV survey Functional Units were annotated with bounding boxes and labels in YOLOv8 format to train YOLOv8 Object Detection Models.
-  
-  It is intended to use this module to continue to develop YOLOv8 Object Detection Models to assist in Prawn Survey work and the semi automated annotation of prawn burrow imagery.
-
-  <img class='fit', src='https://raw.githubusercontent.com/ai4os-hub/smartbay-prawn-burrow-detection/main/neph_pred_small.png'/>
-  
-# doi: http://add-some-DOI-url.com
+summary: AI-based Prawn Burrow detection and classification algorithm based on YOLOv8. The model has been tuned to detect and classify Prawn Burrows in Irish Prawn (Nephrops norvegicus) Fishery Areas.
+description: "AI-based Prawn Burrow detection and classification algorithm based on YOLOv8.\nThe model has been tuned to detect and classify Prawn Burrows in Irish Prawn (Nephrops norvegicus) Fishery Areas.\nNorway prawns (Nephrops norvegicus), also known as the Dublin Bay prawn, are common around the Irish coast. They are found in distinct sandy/muddy areas where the sediment is suitable for them to construct their burrows. Nephrops spend a great deal of time in their burrows and their emergence from these is related to time of year, light intensity and tidal strength. The Irish Nephrops fishery is extremely valuable with landings recently worth around €55m at first sale, supporting an important Irish fishing industry.\n  \nNephrops are managed in Functional Units (FUs). The Marine Institute has conducted [under water television surveys](https://www.marine.ie/site-area/areas-activity/fisheries-ecosystems/nephrops-under-water-tv-surveys) since 2002 to independently estimate abundance, distribution and stock sizes of Nephrops norvegicus.\nAs part of the iMagine project a selection of images from the Underwater TV survey Functional Units were annotated with bounding boxes and labels in YOLOv8 format to train YOLOv8 Object Detection Models.\n\nIt is intended to use this module to continue to develop YOLOv8 Object Detection Models to assist in Prawn Survey work and the semi automated annotation of prawn burrow imagery.\n\n<img class='fit', src='https://raw.githubusercontent.com/ai4os-hub/smartbay-prawn-burrow-detection/main/neph_pred_small.png'/>"
 dates:
-  created: "2024-09-03"
-  updated: "2024-09-03"
+  created: '2024-09-03'
+  updated: '2024-09-03'
 links:
   ai4_template: ai4-template-child/2.1.1
   source_code: https://github.com/ai4os-hub/smartbay-prawn-burrow-detection
   docker_image: ai4oshub/smartbay-prawn-burrow-detection
-  # documentation: http://add-some-documentation.com
   dataset: https://doi.org/10.5281/zenodo.13987958
   weights: https://doi.org/10.5281/zenodo.15366262
-  # citation: http://add-some-DOI-url.com
-  # base_model: http://add-some-link-to-another-model.com
-tags:        # required property, add user-defined tags that you consider relevant
-   - deep learning
-   - vo.imagine-ai.eu
-   - prawn burrow detection
-
-tasks:       # required property, uncomment together with relevant items
-   - Computer Vision
-  # - Natural Language Processing
-  # - Time Series
-  # - Recommender Systems
-  # - Anomaly Detection
-  # - Regression
-  # - Classification
-  # - Clustering
-  # - Dimensionality Reduction
-  # - Generative Models
-  # - Graph Neural Networks
-  # - Optimization
-  # - Reinforcement Learning
-  # - Transfer Learning
-  # - Uncertainty Estimation
-   - Other
-  # - Object Detection
-categories:  # required property, uncomment together with relevant items
-  # - AI4 trainable
-   - AI4 pre trained
-   - AI4 inference
-  # - AI4 tools
-libraries:   # required property, uncomment together with relevant items
-  # - TensorFlow
-   - PyTorch
-  # - Keras
-  # - Scikit-learn
-  # - XGBoost
-  # - LightGBM
-  # - CatBoost
-   - Other
-  # - ultralytics
-data-type:   # optional, uncomment together with relevant items
-   - Image
-  # - Text
-  # - Time Series
-  # - Tabular
-  # - Graph
-  # - Audio
-   - Video
-  # - Other
-  
+  zenodo_doi: https://doi.org/10.5281/zenodo.13989526
+tags:
+- deep learning
+- vo.imagine-ai.eu
+- prawn burrow detection
+tasks:
+- Computer Vision
+- Other
+categories:
+- AI4 pre trained
+- AI4 inference
+libraries:
+- PyTorch
+- Other
+data-type:
+- Image
+- Video
+doi: 10.5281/zenodo.13989526
